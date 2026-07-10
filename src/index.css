@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #111111;
+  --color-luxury-gold: #C8A24C;
+  --color-luxury-gray: #F9F9FB;
+  --color-luxury-darkGray: #707072;
+
+  --font-playfair: 'Playfair Display', serif;
+  --font-sans: 'Inter', 'Outfit', sans-serif;
+
+  --animate-shine: shine 2.5s ease-in-out infinite;
+
+  @keyframes shine {
+    0% {
+      left: -100%;
+    }
+
+    100% {
+      left: 200%;
+    }
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-luxury-black);
+  background-color: #FFFFFF;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair);
+  letter-spacing: 0.025em;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 162, 76, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 162, 76, 0.5);
+}
+
+/* Metallic text styles for live engraving preview */
+.engraving-gold {
+  background: linear-gradient(135deg, #c5a059 0%, #f3e7c4 30%, #c8a24c 70%, #a67c1e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0px 1px 1px rgba(0, 0, 0, 0.55)) drop-shadow(0px -0.5px 0.5px rgba(255, 255, 255, 0.15));
+}
+
+.engraving-rosegold {
+  background: linear-gradient(135deg, #b76e79 0%, #fbd5d7 30%, #c37d88 70%, #904853 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0px 1px 1px rgba(0, 0, 0, 0.55)) drop-shadow(0px -0.5px 0.5px rgba(255, 255, 255, 0.15));
+}
+
+.engraving-silver {
+  background: linear-gradient(135deg, #8a8d8f 0%, #e1e4e6 30%, #a2a6a8 70%, #636668 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0px 1px 1px rgba(0, 0, 0, 0.55)) drop-shadow(0px -0.5px 0.5px rgba(255, 255, 255, 0.15));
+}
+
+.engraving-white {
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5), 0px -0.5px 0.5px rgba(0, 0, 0, 0.3);
+}
+
+.engraving-black {
+  color: rgba(17, 17, 17, 0.85);
+  text-shadow: 0px 1px 1px rgba(255, 255, 255, 0.5), 0px -0.5px 0.5px rgba(0, 0, 0, 0.9);
+}
+
+/* Glassmorphism utility */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glassmorphism-dark {
+  background: rgba(17, 17, 17, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hide scrollbar for elements while keeping interactive sliding functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* Image zoom style transitions */
+.hover-zoom-container img {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-zoom-container:hover img {
+  transform: scale(1.1);
+}
